@@ -39,7 +39,7 @@
         }
     }
     const sleep=(ms)=>new Promise(resolve=>setTimeout(resolve,ms));
-    const GEMINI_API_KEY="AQ.Ab8RN6L9Lc1RvJx5F9UFv45Gefq4T7wQdyhKVJqx5PMw-DGV0w";
+    const GEMINI_API_KEY="";
     const MODEL="gemini-3.5-flash-lite";
 
     function geminiRequest(prompt){
